@@ -25,6 +25,8 @@
 
 基于 NestJS 11 与 Fastify 的后端框架学习实验室。项目通过一个持续演进的任务管理场景，系统学习模块化、依赖注入、请求生命周期、持久化、认证授权、横切能力、异步处理和生产化实践。
 
+[后端学习体系与 HRM 架构十讲](docs/architecture/README.md) 从整体设计开始，逐题练习方案判断。
+
 ## Learning workflow
 
 - [系统学习路线](docs/learning-roadmap.md)：学习阶段、业务增量、验收标准与近期迭代。
